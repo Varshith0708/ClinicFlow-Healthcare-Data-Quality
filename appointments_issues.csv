@@ -1,0 +1,9 @@
+appointment_id,patient_id,doctor_name,appointment_date,appointment_status,department,source_row,issue_details
+A004,,Dr. Mira Vale,2026-01-06,Scheduled,Cardiology,5,Missing patient_id
+A007,PT007,,2026-01-08,Scheduled,Pediatrics,8,Missing doctor_name
+A010,PT010,Dr. Theo Linden,,Scheduled,Dermatology,11,Missing appointment_date
+A012,PT012,Dr. Mira Vale,2026-02-30,Scheduled,Cardiology,13,Invalid appointment_date
+A014,,,2026-01-12,Cancelled,Family Medicine,15,Missing patient_id; Missing doctor_name
+A015,PT015,Dr. Theo Linden,2026-01-13,Pending,Dermatology,16,Invalid appointment_status
+A019,PT019,Dr. Theo Linden,2026-13-01,Scheduled,Dermatology,20,Invalid appointment_date
+A020,PT020,Dr. Mira Vale,2026-01-15,Rescheduled,Cardiology,21,Invalid appointment_status

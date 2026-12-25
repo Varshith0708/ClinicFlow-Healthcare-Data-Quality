@@ -1,0 +1,25 @@
+appointment_id,patient_id,doctor_name,appointment_date,appointment_status,department
+A001,PT001,Dr. Mira Vale,2026-01-05,Scheduled,Cardiology
+A002,PT002,Dr. Rowan Finch,2026-01-05,Completed,Family Medicine
+A003,PT003,Dr. Elise Marlow,2026-01-06,No-show,Pediatrics
+A004,,Dr. Mira Vale,2026-01-06,Scheduled,Cardiology
+A005,PT005,Dr. Theo Linden,2026-01-07,Completed,Dermatology
+A006,PT006,Dr. Rowan Finch,2026-01-07,Cancelled,Family Medicine
+A007,PT007,,2026-01-08,Scheduled,Pediatrics
+A008,PT008,Dr. Elise Marlow,2026-01-08,Completed,Pediatrics
+A009,PT009,Dr. Mira Vale,2026-01-09,Completed,Cardiology
+A010,PT010,Dr. Theo Linden,,Scheduled,Dermatology
+A011,PT011,Dr. Rowan Finch,2026-01-10,No-show,Family Medicine
+A012,PT012,Dr. Mira Vale,2026-02-30,Scheduled,Cardiology
+A013,PT013,Dr. Elise Marlow,2026-01-12,Completed,Pediatrics
+A014,,,2026-01-12,Cancelled,Family Medicine
+A015,PT015,Dr. Theo Linden,2026-01-13,Pending,Dermatology
+A016,PT016,Dr. Mira Vale,2026-01-13,Scheduled,Cardiology
+A017,PT017,Dr. Rowan Finch,2026-01-14,Completed,Family Medicine
+A018,PT018,Dr. Elise Marlow,2026-01-14,Cancelled,Pediatrics
+A019,PT019,Dr. Theo Linden,2026-13-01,Scheduled,Dermatology
+A020,PT020,Dr. Mira Vale,2026-01-15,Rescheduled,Cardiology
+A021,PT021,Dr. Rowan Finch,2026-01-16,Completed,Family Medicine
+A022,PT022,Dr. Elise Marlow,2026-01-16,Scheduled,Pediatrics
+A002,PT002,Dr. Rowan Finch,2026-01-05,Completed,Family Medicine
+A012,PT012,Dr. Mira Vale,2026-02-30,Scheduled,Cardiology

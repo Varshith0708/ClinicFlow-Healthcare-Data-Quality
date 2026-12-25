@@ -1,0 +1,16 @@
+ClinicFlow Appointment Data Quality Report
+==========================================
+Original rows: 24
+Exact duplicate rows removed: 2
+Rows after duplicate removal: 22
+
+Validation results (after duplicate removal)
+Records with missing values: 4
+Records with invalid dates: 2
+Records with invalid statuses: 2
+Records with any validation issue: 8
+
+Summary
+14 of 22 retained records pass validation.
+Records with validation issues remain in the cleaned CSV for review.
+Issue categories can overlap. Duplicate removals are counted separately.
